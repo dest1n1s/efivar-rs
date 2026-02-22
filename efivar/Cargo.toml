@@ -1,6 +1,6 @@
 [package]
-name = "efivar"
-version = "2.0.0"
+name = "efivar-fix"
+version = "2.0.1"
 authors = ["Alixinne <alixinne@pm.me>", "iTrooz <cratesio@itrooz.fr>"]
 license = "MIT"
 readme = "README.md"
